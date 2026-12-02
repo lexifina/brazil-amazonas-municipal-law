@@ -1,0 +1,21 @@
+{
+ "corpus": "br/amazonas/municipal/acts",
+ "path": "brazil/amazonas/municipal/acts",
+ "acts": 42,
+ "future_branch": "futuro",
+ "publisher": "Câmaras Municipais de Amazonas (SAPL)",
+ "name": "Amazonas: municipal chambers",
+ "code": "BR-AM-MUNICIPAL",
+ "language": "pt",
+ "coverage": "42 acts, 42 dated versions from 2026-05-04 to 2026-10-21; each act as enacted, later changes not applied",
+ "history": "as-enacted",
+ "history_from": "2026-05-04",
+ "record_to": "2026-11-06",
+ "checked_on": "2026-11-06",
+ "record_note": "Publisher: Câmaras Municipais de Amazonas (SAPL).",
+ "in_force_trailer": "In-force",
+ "citation": {
+  "file": "([^/]+)/art-0*([0-9]+)\\.md",
+  "cites": "[Aa]rt(igo|\\.)? ?{n}([^0-9]|$)"
+ }
+}
